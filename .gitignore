@@ -1,4 +1,4 @@
-archive
+archive/*/*
 profile/*.md
 .codex
 .claude
