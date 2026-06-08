@@ -103,6 +103,8 @@ Optional Sections (if applicable):
 - Do not use em dashes
 - For job experiences that are relevant but don't contain any information about
   the impact or responsibilities performed there, condense to one line
+- Always use past tense except for the professional summary (use whatever tense
+  makes sense there)
 
 ## Important notes
 
