@@ -1,7 +1,10 @@
 # Resume Workbench
 
 The goal here is to just drop the job description in and get a perfect resume
-out. Resumes and their respective job descriptions are archived by date.
+out. The main focus is engineering roles. 
+
+The agent workflow is self-contained in `task.md`. Resumes and their respective
+job descriptions' output are archived by date.
 
 ## Getting started
 

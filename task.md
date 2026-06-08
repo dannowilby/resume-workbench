@@ -18,7 +18,8 @@ at their profile and produce a resume that would get them an interview.
 2. Gather more data The information provided in the `profile/` directory will
     never be enough on its own. Your job is to look at the various sources. For
     example, if there is a github link follow it and see if they have any pinned
-    projects on their github page. This is valuable data. If a provided link
+    projects on their github page. Any non-pinned projects are also worth
+    exploring if they look professional. This is valuable data. If a provided link
     look like it could contain important information for making the application
     strong, follow it. If there is any conflicting data from your searches, take
     the information provided in the `profile/` directory as the preferable

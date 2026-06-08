@@ -6,3 +6,6 @@ generate MODEL ID:
     mkdir -p archive/$(date +%Y/%m/%d)
     mv rendercv_output archive/$(date +%Y/%m/%d)/{{ID}}
     printf '%s\n' 'cv:' > resume.yaml
+
+view-draft:
+    xdg-open rendercv_output/*.pdf
